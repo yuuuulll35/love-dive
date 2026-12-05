@@ -234,7 +234,7 @@
       </form>
     </div>
 
-    <p class="credit">@gimyunseul92364</p>
+    <p class="credit">@gimgane051407</p>
   </div>
 </main>
 
